@@ -40,7 +40,7 @@ Diff = A ⊕ B ⊕ Bin
 Borrow out = A'Bin + A'B + BBin
 
 
-Procedure
+#Procedure
 Procedure to Design a Half Adder
 
 Identify the two single-bit binary inputs A and B.
@@ -69,7 +69,7 @@ Implement the Difference using an XOR gate and the Borrow using NOT and AND gate
 Check the correctness of outputs by comparing them with the truth table.
 
 
-Program:
+#Program:
 Half Adder
 ```
 // Half Adder in Verilog
@@ -103,6 +103,13 @@ endmodule
 Developed by: VANATHI T
 RegisterNumber: 25013590
 
-RTL Schematic
-Output Timing Waveform
+#RTL Schematic : 
+HALF ADDER:
+<img width="1920" height="1020" alt="Screenshot 2025-12-08 155633" src="https://github.com/user-attachments/assets/97ee1bab-b3be-4272-af20-00aa052201fc" />
+
+HALF SUBTRACTOR:
+<img width="1920" height="1020" alt="Screenshot 2025-12-08 161745" src="https://github.com/user-attachments/assets/9201e20d-3596-4482-bfb1-cedbc927397e" />
+
+
+Output Timing Waveform:
 Result: Thus, the Full Adder and Full Subtractor circuits are designed and the truth tables is verified using Quartus software.
