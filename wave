@@ -1,9 +1,9 @@
 onerror {resume}
 quietly WaveActivateNextPane {} 0
-add wave -noupdate /half_adder/a
-add wave -noupdate /half_adder/b
-add wave -noupdate /half_adder/sum
-add wave -noupdate /half_adder/carry
+add wave -noupdate /half_subtracter/a
+add wave -noupdate /half_subtracter/b
+add wave -noupdate /half_subtracter/diff
+add wave -noupdate /half_subtracter/borrow
 TreeUpdate [SetDefaultTree]
 WaveRestoreCursors {{Cursor 1} {0 ps} 0}
 quietly wave cursor active 0
