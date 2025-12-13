@@ -1,44 +1,40 @@
 # HALF_ADDER_SUBTRACTOR
-Implementation-of-Full-Adder-and-Full-subtractor-circuit
-AIM:
-To design a Full Adder and Full Subtractor circuit and verify its truth table in Quartus using Verilog programming.
+Implementation-of-Half-Adder-and-Half Subtractor-circuit
 
+AIM:
+
+To design a half adder and half subtractor circuit and verify its truth table in Quartus using Verilog programming.
 
 Equipments Required:
 
 Hardware – PCs, Cyclone II , USB flasher
 
-Software – Quartus prime
+Software – Quartus prime Theory Adders are digital circuits that carry out the addition of numbers.
 
-Full Adder and Full Subtractor
+Half Adder
 
-Full Adder
+Half adder is a combinational circuit that performs simple addition of two binary numbers. The input variables designate the augend and addend bits; the output variables produce the sum and carry. It is necessary to specify two output variables because the result may consist of two binary digits.
 
-Full adder is a digital circuit used to calculate the sum of three binary bits. It consists of three inputs and two outputs. Two of the input variables, denoted by A and B, represent the two significant bits to be added. The third input, Cin, represents the carry from the previous lower significant position. Two outputs are necessary because the arithmetic sum of three binary digits ranges in value from 0 to 3, and binary 2 or 3 needs two digits. The two outputs are sum and carry.
-
-
-Sum =A’B’Cin + A’BCin’ + ABCin + AB’Cin’ = A ⊕ B ⊕ Cin
+Sum = A’B+AB’ =A ⊕ B Carry = AB
 
 
-Carry = AB + ACin + BCin
+Figure -01 HALF ADDER
+
+<img width="449" height="225" alt="image" src="https://github.com/user-attachments/assets/a289139c-1927-40e2-a6a4-927fe6b3a46f" />
+
+
+Half Subtractor
+
+The half-subtractor is a combinational circuit which is used to perform subtraction of two bits. It has two inputs, X (minuend) and Y (subtrahend) and two outputs D (difference) and B (borrow). To perform x - y, we have to check the relative magnitudes of x and y. If x ;;, y, we have three possibilities: 0 - 0 = 0, 1 - 0 = 1, and 1 - I = 0. The result is called the difference bit. If x < y, we have 0 - I, and it is necessary to borrow a 1 from the next higher stage. The I borrowed from the next higher stage adds 2 to the minuend bit, just as in the decimal system a borrow adds 10 to a minuend digit. With the minuend equal to 2, the difference becomes 2 - I = 1. The half-subtractor needs two outputs. One output generates the difference and will be designated by the symbol D. The second output, designated B for borrow, generates the binary signal that informs the next stage that a I has been borrowed.
+
+
+Diff = A’B+AB’ =A ⊕ B Borrow = A’B
 
 
 
-Figure -1 FULL ADDER
+Figure -02 HALF Subtractor
 
-<img width="635" height="315" alt="Screenshot 2025-12-13 205309" src="https://github.com/user-attachments/assets/a1f37ab1-7809-4e29-b5c9-1430b6c3f43b" />
-
-Full Subtractor
-
-<img width="759" height="307" alt="Screenshot 2025-12-13 205408" src="https://github.com/user-attachments/assets/9038eaee-2e10-4c4e-9e0d-7acd51471cfc" />
-
-A full subtractor is a combinational circuit that performs subtraction involving three bits, namely minuend, subtrahend, and borrow-in . It accepts three inputs: minuend, subtrahend and a borrow bit and it produces two outputs: difference and borrow.
-
-Diff = A ⊕ B ⊕ Bin
-
-
-Borrow out = A'Bin + A'B + BBin
-
+<img width="524" height="298" alt="image" src="https://github.com/user-attachments/assets/2f47276c-2517-485e-be52-f68b379f2886" />
 
 #Procedure
 Procedure to Design a Half Adder
@@ -53,9 +49,6 @@ Implement the Sum using an XOR gate and the Carry using an AND gate.
 
 Verify the circuit output for all input combinations using the truth table.
 
-
-
-
 Procedure to Design a Half Subtractor
 
 Identify the two single-bit inputs A (minuend) and B (subtrahend).
@@ -68,6 +61,15 @@ Implement the Difference using an XOR gate and the Borrow using NOT and AND gate
 
 Check the correctness of outputs by comparing them with the truth table.
 
+Type the program in Quartus software.
+
+Compile and run the program.
+
+Generate the RTL schematic and save the logic diagram.
+
+Create nodes for inputs and outputs to generate the timing diagram.
+
+For different input combinations generate the timing diagram.
 
 #Program:
 Half Adder
@@ -85,7 +87,7 @@ module half_adder (
 
 endmodule
 ```
-Half Subtractor
+Half Subtractor 
 ```
 // Half Subtractor in Verilog
 module half_subtractor (
@@ -100,16 +102,14 @@ module half_subtractor (
 endmodule
 ```
 
+
 Developed by: VANATHI T
 RegisterNumber: 25013590
 
-#RTL Schematic : 
-HALF ADDER:
-<img width="1920" height="1020" alt="Screenshot 2025-12-08 155633" src="https://github.com/user-attachments/assets/97ee1bab-b3be-4272-af20-00aa052201fc" />
+#RTL Schematic
+Half- adder
+<img width="1920" height="1020" alt="Screenshot 2025-12-13 210945" src="https://github.com/user-attachments/assets/4015cc2c-8816-426d-be5e-298916abe399" />
+Half- subtractor
+<img width="1920" height="1020" alt="Screenshot 2025-12-13 215731" src="https://github.com/user-attachments/assets/07ca3c88-8968-416f-aff0-9cefa69c03dd" />
 
-HALF SUBTRACTOR:
-<img width="1920" height="1020" alt="Screenshot 2025-12-08 161745" src="https://github.com/user-attachments/assets/9201e20d-3596-4482-bfb1-cedbc927397e" />
-
-
-Output Timing Waveform:
-Result: Thus, the Full Adder and Full Subtractor circuits are designed and the truth tables is verified using Quartus software.
+Result: designed a half adder and half subtractor circuit and verified its truth table in Quartus using Verilog programming.
